@@ -1,0 +1,33 @@
+# Environment & secrets
+.env
+*.env
+backend/.env
+.streamlit/secrets.toml
+!.env.example
+!backend/.env.example
+
+# Node / Vite
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+npm-debug.log*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Generated / temporary audio assets
+assets/temp_audio.mp3
+assets/input_audio.wav
+backend/assets/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+*.log
