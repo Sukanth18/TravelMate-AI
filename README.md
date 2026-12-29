@@ -128,6 +128,7 @@ Travel/
 │   └── map_bg.png             # Static background asset (temp audio files are gitignored)
 ├── dataset/
 │   └── descriptions.csv       # Supplemental descriptions dataset
+├── images/                    # Application screenshots displayed in README.md
 ├── api.py                     # Standalone Groq API test script (reads GROQ_API_KEY from .env)
 ├── app.py                     # Legacy Streamlit prototype (optional, not required for main app)
 ├── .gitignore                 # Excludes .env, .streamlit/secrets.toml, node_modules, dist, __pycache__, temp audio
@@ -180,6 +181,31 @@ Travel/
 - Sky-blue activity subheadings and flexible timeline parsing (`-`, `–`, `—`, `:`)
 - **Budget Estimator (₹):** Live breakdown (*Stay, Food & Cafés, Local Transport, Sightseeing*) across `Budget`, `Mid-Range`, and `Luxury` tiers and `Solo / Couple / Family / Group`. Automatically treats 1-day trips as **`Day trip (no overnight stay)`** with **`₹0`** for stay.
 - **Check Live Weather (Independent Button):** Uses **Open-Meteo** directly from the browser to display current temperature, condition, humidity, wind, a 4-day high/low & rain-chance strip, and a dynamic packing tip. *(Does not auto-run when clicking Generate Timeline.)*
+
+---
+
+## 📸 Application Screenshots
+
+### 1. Home Page
+![Home Page](images/1.%20Home%20Page.png)
+![Home Page - Destinations & Features](images/2.%20Home%20Page-2.png)
+
+### 2. AI Chat Page
+![AI Chat Page](images/3.%20AI%20Chat%20Page-1.png)
+![AI Chat Page - Response & Voice Playback](images/4.%20AI%20Chat%20Page-2.png)
+
+### 3. Insights Page (Summarizer)
+![Insights Page](images/5.%20Insights%20Page-1.png)
+![Insights Page - Summary Result](images/6.%20Insights%20Page-2.png)
+
+### 4. Explore Page
+![Explore Page](images/7.%20Explore%20Page.png)
+
+### 5. Blog Page (Travel Journal)
+![Blog Page](images/8.%20Blog%20Page.png)
+
+### 6. Itinerary Planner Page
+![Itinerary Planner Page](images/9.%20Itinerary%20Page.png)
 
 ---
 
